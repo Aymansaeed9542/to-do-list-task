@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Smart To-Do — DOM & Events</title>
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+    <main class="app">
+        <header>
+            <h1>Smart To-Do List</h1>
+        </header>
+
+        <section class="controls">
+            <form id="add-form" class="row" autocomplete="off">
+                <input id="new-input" type="text" placeholder="Add a task and press Enter" />
+                <button id="add-btn" type="submit">Add</button>
+            </form>
+
+            <div class="toolbar">
+                <div class="filters">
+                    <button class="filter active" data-filter="all">All</button>
+                    <button class="filter" data-filter="active">Active</button>
+                    <button class="filter" data-filter="completed">Completed</button>
+                </div>
+
+                <div class="search">
+                    <input id="search" type="search" placeholder="Search..." />
+                </div>
+
+                <div class="actions">
+                    <button id="clear-completed">Clear Completed</button>
+                </div>
+
+                <div class="stats" id="stats"></div>
+            </div>
+        </section>
+
+        <ul id="todo-list" class="list"></ul>
+
+        <footer class="footer">
+            <small>Tasks are saved in localStorage • CustomEvent 'items-changed' is used</small>
+        </footer>
+    </main>
+
+    <script src="./js/main.js" defer></script>
+</body>
+
+</html>
